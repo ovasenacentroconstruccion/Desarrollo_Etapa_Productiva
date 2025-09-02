@@ -71,7 +71,7 @@
   <string role="key" value="_intendedEndUserRoleType"></string>
   <unicode value=""></unicode>
   <string role="key" value="_isChanged"></string>
-  <bool value="1"></bool>
+  <bool value="0"></bool>
   <string role="key" value="_isTemplate"></string>
   <bool value="0"></bool>
   <string role="key" value="_lang"></string>
@@ -172,6 +172,8 @@
            <string value=""></string>
            <string role="key" value="anchor_names"></string>
            <list></list>
+           <string role="key" value="anchors_linked_from_fields"></string>
+           <dictionary></dictionary>
            <string role="key" value="content_w_resourcePaths"></string>
            <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;Este recurso te guiará a través de los 7 pasos necesarios para planificar, ejecutar y finalizar con éxito tu etapa productiva. Navega por cada una de las secciones para conocer los requisitos, formatos y procedimientos que debes seguir.&lt;/p&gt;&lt;/div&gt;"></unicode>
            <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
@@ -196,7 +198,7 @@
            <string role="key" value="nextImageId"></string>
            <int value="0"></int>
            <string role="key" value="parentNode"></string>
-           <none></none>
+           <reference key="3"></reference>
           </dictionary>
          </instance>
         </list>
@@ -297,6 +299,8 @@
            <string value=""></string>
            <string role="key" value="anchor_names"></string>
            <list></list>
+           <string role="key" value="anchors_linked_from_fields"></string>
+           <dictionary></dictionary>
            <string role="key" value="content_w_resourcePaths"></string>
            <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;ul&gt;
 &lt;li&gt;Identificar las modalidades de la etapa productiva.&lt;/li&gt;
@@ -325,7 +329,7 @@
            <string role="key" value="nextImageId"></string>
            <int value="0"></int>
            <string role="key" value="parentNode"></string>
-           <none></none>
+           <reference key="3"></reference>
           </dictionary>
          </instance>
         </list>
@@ -451,6 +455,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span style=&quot;color: #ff0000;&quot;&gt;Nota 1:&lt;/span&gt; &lt;/strong&gt;Los enlaces le permiten descargar los archivos para que usted los diligencie, &lt;strong&gt;&lt;span style=&quot;color: #ff0000;&quot;&gt;NO&lt;/span&gt;&lt;/strong&gt; debe solicitar permiso para editar el documento en línea.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;span style=&quot;color: #ff0000;&quot;&gt;Nota 2:&lt;/span&gt;&lt;/strong&gt; Para la formación a nivel de tecnologías, es obligatorio presentar las pruebas TyT para su certificación, la información sobre todo el proceso lo deben consultar con la persona a cargo &lt;span style=&quot;color: #0000ff;&quot;&gt;Nelson Alcalde&lt;/span&gt;: &lt;a href=&quot;mailto:tyt9228@sena.edu.co&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;tyt9228@sena.edu.co&lt;/a&gt;&lt;/p&gt;
@@ -478,12 +484,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="9"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="bulb"></unicode>
            <string role="key" value="id"></string>
            <unicode value="3"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -606,6 +612,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p style=&quot;text-align: justify;&quot;&gt;Este espacio es perfecto para organizar las 4 modalidades sin saturar el contenido de esta OVA. Cada sección del acordeón corresponderá a una modalidad, no te lo pierdas.&lt;/p&gt;&lt;/div&gt;"></unicode>
               <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
@@ -630,12 +638,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="12"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="bulb"></unicode>
            <string role="key" value="id"></string>
            <unicode value="5"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -731,6 +739,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;- Debe enviar el formato “&lt;a href=&quot;https://docs.google.com/spreadsheets/d/16V7pxa-XJRAcHuVHlbM1-8-uhh6HfQAY/edit?usp=drive_link&amp;amp;ouid=112517346637473481032&amp;amp;rtpof=true&amp;amp;sd=true&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;GFPI-F-165 SELECCIÓN MODIFICACIÓN ALTERNATIVA ETAPA PRODUCTIVA.xlsx&lt;/a&gt;” diligenciado al instructor asignado y a &lt;span style=&quot;color: #0000ff;&quot;&gt;&lt;strong&gt;Patricia Sanchez&lt;/strong&gt;&lt;/span&gt; quien le activará el acceso al &lt;a href=&quot;https://caprendizaje.sena.edu.co/sgva/SGVA_Diseno/pag/login.aspx&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Sistema de Gestión Virtual de Aprendices - SGVA.&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;- Debe crear su Hoja de vida en el formato SENA y subirlo a la plataforma SGVA:&lt;a href=&quot;https://docs.google.com/document/d/1PWIDTNJPeDJEztxb4tYqCxb5PwkoHsfC/edit?usp=drive_link&amp;amp;ouid=112517346637473481032&amp;amp;rtpof=true&amp;amp;sd=true&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt; formato hoja vida sena.doc&lt;/a&gt;&lt;/p&gt;
@@ -766,12 +776,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="12"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="talk"></unicode>
            <string role="key" value="id"></string>
            <unicode value="6"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -867,6 +877,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;ul&gt;
 &lt;li&gt;Para el desarrollo del proyecto productivo, debe realizar todos los pasos que se relacionan en el documento &lt;a href=&quot;https://docs.google.com/spreadsheets/d/1j_bOmXpiAwSID64fxK19GjJmv4V9lTy4/edit?usp=sharing&amp;amp;ouid=112517346637473481032&amp;amp;rtpof=true&amp;amp;sd=true&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PROCESO PARA INICIO ETAPA PRODUCTIVA MEDIANTE PROYECTO PRODUCTIVO.xlsx&lt;/a&gt;&lt;/li&gt;
@@ -900,12 +912,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="12"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="talk"></unicode>
            <string role="key" value="id"></string>
            <unicode value="7"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -1001,6 +1013,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;ul&gt;
 &lt;li&gt;Debe solicitar la &lt;span style=&quot;color: #000000;&quot;&gt;&lt;strong&gt;carta laboral o una certificación&lt;/strong&gt;&lt;/span&gt; que indique la fecha de inicio del contrato y la fecha fin si es a término fijo, si es a término indefinido sólo la fecha de inicio.&lt;/li&gt;
@@ -1032,12 +1046,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="12"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="talk"></unicode>
            <string role="key" value="id"></string>
            <unicode value="8"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -1133,6 +1147,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;ul&gt;
 &lt;li&gt;Se debe llenar el formato: &lt;a href=&quot;https://docs.google.com/document/d/1SYghutQAfSdemwP-xz2TaIlV96-bYrmG/edit?usp=drive_link&amp;amp;ouid=112517346637473481032&amp;amp;rtpof=true&amp;amp;sd=true&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Formato Acuerdo de voluntades&lt;/a&gt;, el cual debe llevar las firmas de todas las partes involucradas y relacionar las actividades que se desarrollarán durante el periodo de etapa productiva que estén relacionadas con el programa de formación, estas actividades deben ser validadas por el instructor técnico asignado.&lt;/li&gt;
@@ -1162,12 +1178,12 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="12"></reference>
              </dictionary>
             </instance>
            </list>
            <string role="key" value="icon"></string>
-           <unicode value=""></unicode>
+           <unicode value="talk"></unicode>
            <string role="key" value="id"></string>
            <unicode value="9"></unicode>
            <string role="key" value="ideviceCategory"></string>
@@ -2383,7 +2399,7 @@
   <string role="key" value="scowwebsite"></string>
   <bool value="0"></bool>
   <string role="key" value="style"></string>
-  <unicode value="INTEF"></unicode>
+  <unicode value="estilo-CREA_Extremadura"></unicode>
   <string role="key" value="sugaractivityname"></string>
   <string value=""></string>
   <string role="key" value="sugarservicename"></string>
